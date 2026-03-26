@@ -1,0 +1,93 @@
+body{
+
+
+     background: url("../imagene/fondo.jpg");
+     background-repeat: no-repeat ;
+     background-position: center;
+     background-attachment: fixed;
+
+}
+
+a{
+    font-size: 40px;
+    text-decoration: dotted;
+    margin: 20px;
+    background-color: rgb(250, 112, 186);
+    padding: 10px;
+    display: inline block;
+    color: aqua;
+    box-shadow: 8px 8px 8px rgb(245, 29, 245)
+
+} 
+
+a:hover {
+    box-shadow: 4px 4px 4px rgb(0, 255, 21);
+    background: #73bde7;
+    color:rgb(245, 29, 245);
+   
+
+}
+
+a:active{
+
+    box-shadow: none;
+    background: #e22c2c;
+    color: blue;
+
+}
+
+div{
+
+    width: 70%;
+    background: #b18dec;
+    height: 80px;
+    margin: 40px;
+    padding: 40px;
+    border: 10px inset #f1d34d;
+}
+
+h1{
+
+    color: rgb(26, 24, 24);
+    text-align: left;
+    font-size: 50px;
+    font-family: "Arial";
+}
+
+
+ h2{
+
+    color:rgb(255, 94, 0);
+    text-align: left;
+    font-size: 45px;
+    font-family: "Arial"; 
+
+    
+}
+
+h3{
+
+    color:chocolate;
+    text-align: left;
+    font-size: 35px;
+    font-family: "Trebuchet MS";
+}
+
+p{
+
+    color:rgb(17, 17, 17);
+    text-align: justify;
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+img{
+
+  width: 350px;
+  height: 250px;
+  margin: 200;
+  align-items: center;
+  border-radius: 75px;
+  border: 15px ridge #f1d34d;
+}
+

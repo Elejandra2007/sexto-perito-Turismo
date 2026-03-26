@@ -1,0 +1,82 @@
+body{
+
+
+     background: url("../imagene/12.jpg");
+     background-repeat: no-repeat ;
+     background-position: center;
+     background-attachment: fixed;
+}
+
+div{
+   
+    background: #fd59fd;
+    height: 100px;
+    margin: 40px;
+    padding: 50px;
+    border: 5px groove #5e8ff7;
+}
+
+a{
+    font-size: 35px;
+    text-decoration:dashed;
+    margin: 30px;
+    background-color: rgb(252, 76, 32);
+    padding: 30px;
+    display: inline-block;
+    color: rgb(71, 11, 253);
+    box-shadow: 15px 10px 10px rgb(139, 245, 129)
+
+} 
+
+a:hover {
+    box-shadow: 6px 6px 6px rgb(248, 122, 217);
+    background: #62e0e9;
+    color:rgb(7, 7, 7);
+}
+
+a:active{
+
+    box-shadow: none;
+    background: #215af7;
+    color: rgb(244, 244, 250);
+
+}
+
+
+h1{
+   
+
+    color:rgb(7, 112, 233);
+    text-align: left;
+    font-size: 50px;
+    font-family: "Arial";
+}
+
+
+ h2{
+
+    color:rgb(235, 174, 45);
+    text-align: left;
+    font-size: 35px;
+    font-family: "Arial"; 
+
+    
+}
+
+p{
+
+    color:rgb(17, 17, 17);
+    text-align: justify;
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+img{
+
+  width: 350px;
+  height: 250px;
+  margin: 25px;
+  align-items: center;
+  border-radius: 75px;
+  border: 5px groove #F527E4;
+}
